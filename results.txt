@@ -1,0 +1,21 @@
+valid_scores([0, 100],) -> [0, 100] (expected [0, 100])
+valid_scores([-1, 101, None],) -> [] (expected [])
+valid_scores([42, 60, None, 75, 80, -1, 30, 90],) -> [42, 60, 75, 80, 30, 90] (expected [42, 60, 75, 80, 30, 90])
+valid_scores           3/3 passed
+mean_score([None],) -> None (expected None)
+mean_score([0, 100],) -> 50.0 (expected 50)
+mean_score([42, 60, None, 75, 80, -1, 30, 90],) -> 62.83 (expected 62.83)
+mean_score             3/3 passed
+pass_count([49, 50],) -> 1 (expected 1)
+pass_count([],) -> 0 (expected 0)
+pass_count([42, 60, None, 75, 80, -1, 30, 90],) -> 4 (expected 4)
+pass_count             3/3 passed
+majority_label([10, 20, 50],) -> Fail (expected Fail)
+majority_label([49, 50],) -> Pass (expected Pass)
+majority_label([42, 60, None, 75, 80, -1, 30, 90],) -> Pass (expected Pass)
+majority_label         3/3 passed
+accuracy([42, 60, None, 75, 80, -1, 30, 90], [35, 50, 68, 44, 95]) -> 60.0 (expected 60.0)
+accuracy([2, 20], [40, 30]) -> 100.0 (expected 100.0)
+accuracy([], [35, 50, 68, 44, 95]) -> None (expected None)
+accuracy               3/3 passed
+Total                  15/15 passed
